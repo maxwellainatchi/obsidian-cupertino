@@ -1,0 +1,14 @@
+{
+  "name": "obsidian-cupertino",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build configuration for the Obsidian Cupertino theme",
+  "scripts": {
+    "build": "sass src/theme.scss theme.css --style=expanded --no-source-map",
+    "build:min": "sass src/theme.scss theme.css --style=compressed --no-source-map",
+    "watch": "sass --watch src/theme.scss:theme.css --style=expanded --no-source-map"
+  },
+  "devDependencies": {
+    "sass": "^1.93.2"
+  }
+}
