@@ -8,12 +8,42 @@
 
     --inline-title-color: inherit;
 
-    --h1-size: 1.5em;
-    --h2-size: 1.25em;
-    --h3-size: 1.125em;
-    --h4-size: 1em;
-    --h5-size: 1em;
-    --h6-size: 0.875em;
+    --h1-size: 1.95em;
+    --h2-size: 1.55em;
+    --h3-size: 1.3em;
+    --h4-size: 1.12em;
+    --h5-size: 0.98em;
+    --h6-size: 0.88em;
+
+    --h1-align: center;
+    --h1-transform: uppercase;
+    --h1-decoration: underline;
+    --h1-decoration-thickness: 0.16em;
+
+    --h2-align: start;
+    --h2-transform: none;
+    --h2-decoration: underline;
+    --h2-decoration-thickness: 0.11em;
+
+    --h3-align: start;
+    --h3-transform: none;
+    --h3-decoration: underline;
+    --h3-decoration-thickness: 0.08em;
+
+    --h4-align: start;
+    --h4-transform: none;
+    --h4-decoration: none;
+    --h4-decoration-thickness: 0;
+
+    --h5-align: start;
+    --h5-transform: uppercase;
+    --h5-decoration: underline;
+    --h5-decoration-thickness: 0.06em;
+
+    --h6-align: start;
+    --h6-transform: uppercase;
+    --h6-decoration: none;
+    --h6-decoration-thickness: 0;
 
     --file-margins-y: 32px;
     --file-margins-x: 32px;
@@ -213,6 +243,84 @@
   .HyperMD-header {
     letter-spacing: normal !important;
     text-wrap: pretty;
+  }
+
+  .markdown-rendered h1,
+  .HyperMD-header-1 {
+    text-align: var(--h1-align);
+    text-transform: var(--h1-transform);
+    font-variant-caps: all-small-caps;
+    font-size: var(--h1-size);
+    font-weight: var(--font-bold);
+    text-decoration: var(--h1-decoration);
+    text-decoration-thickness: var(--h1-decoration-thickness);
+    text-underline-offset: 0.22em;
+    margin-block: 2.1em 0.5em;
+  }
+
+  .markdown-rendered h2,
+  .HyperMD-header-2 {
+    text-align: var(--h2-align);
+    text-transform: var(--h2-transform);
+    font-size: var(--h2-size);
+    font-weight: var(--font-semibold);
+    text-decoration: var(--h2-decoration);
+    text-decoration-thickness: var(--h2-decoration-thickness);
+    text-underline-offset: 0.2em;
+    margin-block: 1.7em 0.45em;
+  }
+
+  .markdown-rendered h3,
+  .HyperMD-header-3 {
+    text-align: var(--h3-align);
+    text-transform: var(--h3-transform);
+    font-size: var(--h3-size);
+    font-weight: var(--font-semibold);
+    text-decoration: var(--h3-decoration);
+    text-decoration-thickness: var(--h3-decoration-thickness);
+    text-underline-offset: 0.16em;
+    border-bottom: 1px solid color-mix(in srgb, var(--text-muted) 40%, transparent);
+    padding-bottom: 0.08em;
+    margin-block: 1.4em 0.4em;
+  }
+
+  .markdown-rendered h4,
+  .HyperMD-header-4 {
+    text-align: var(--h4-align);
+    text-transform: var(--h4-transform);
+    font-size: var(--h4-size);
+    font-style: italic;
+    letter-spacing: 0.01em;
+    font-weight: var(--font-medium);
+    text-decoration: var(--h4-decoration);
+    margin-block: 1.15em 0.35em;
+  }
+
+  .markdown-rendered h5,
+  .HyperMD-header-5 {
+    text-align: var(--h5-align);
+    text-transform: var(--h5-transform);
+    font-variant-caps: all-small-caps;
+    font-size: var(--h5-size);
+    font-weight: var(--font-semibold);
+    color: var(--text-muted);
+    text-decoration: var(--h5-decoration);
+    text-decoration-thickness: var(--h5-decoration-thickness);
+    text-underline-offset: 0.14em;
+    margin-block: 1em 0.3em;
+  }
+
+  .markdown-rendered h6,
+  .HyperMD-header-6 {
+    text-align: var(--h6-align);
+    text-transform: var(--h6-transform);
+    font-variant-caps: all-small-caps;
+    font-size: var(--h6-size);
+    font-weight: var(--font-medium);
+    color: var(--text-faint);
+    text-decoration: var(--h6-decoration);
+    text-decoration-thickness: var(--h6-decoration-thickness);
+    margin-block: 0.85em 0.25em;
   }
 
   // Highlights
